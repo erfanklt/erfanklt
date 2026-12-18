@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi, I'm Erfan Kalantari 👋
 
-<!--
-**erfanklt/erfanklt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an M.Sc. student in **Artificial Intelligence** at the **Institute for Advanced Studies in Basic Sciences (IASBS)**. My primary focus is on understanding the mathematical and algorithmic foundations of AI and applying them to real-world visual and interdisciplinary problems.
 
-Here are some ideas to get you started:
+#### 🔬 Research & Focus Areas
+- **Deep Learning & Computer Vision**
+- **Medical Image Analysis**
+- **Interdisciplinary AI & Scientific Computing**
+- **Optimization & Mathematical Foundations of ML**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Technical Stack
+- **Languages:** Python, SQL
+- **AI & Data Science:** TensorFlow, Keras, Scikit-learn, NumPy, Pandas, Matplotlib
+- **Databases & Tools:** PostgreSQL, Git, Linux
+
+#### 🌱 Currently Working On
+- Implementing core Machine Learning, Computational Data Mining, and Convex Optimization algorithms from scratch.
+- Exploring interdisciplinary research at the intersection of Computer Vision and medical/scientific data.
+
+#### 📫 Connect with Me
+- **LinkedIn:** https://www.linkedin.com/in/erfan-kalantari
+- **Email:** erfan.kalantari.ai@gmail.com
